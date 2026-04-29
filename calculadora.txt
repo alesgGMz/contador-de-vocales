@@ -1,0 +1,38 @@
+let num1 = 90;
+let num2 = 30;
+let operacion = "suma"; // Cambia este valor para probar diferentes casos
+let resultado;
+function sumar(a, b) {
+    resultado = a + b;
+    console.log(`Resultado suma: ${resultado}`);
+}
+
+function restar(a, b) {
+    resultado = a - b;
+    console.log(`Resultado resta: ${resultado}`);
+}
+
+function multiplicar(a, b) {
+    resultado = a * b;
+    console.log(`Resultado multiplicación: ${resultado}`);
+}
+
+function dividir(a, b) {
+    if (b === 0) {
+        console.log("Error: No se puede dividir por cero");
+    } else {
+        resultado = a / b;
+        console.log(`Resultado división: ${resultado}`);
+    }
+}
+if (operacion === "suma") {
+    sumar(num1, num2);
+} else if (operacion === "resta") {
+    restar(num1, num2);
+} else if (operacion === "multiplicacion") {
+    multiplicar(num1, num2);
+} else if (operacion === "division") {
+    dividir(num1, num2);
+} else {
+    console.log("Operación no válida");
+}
